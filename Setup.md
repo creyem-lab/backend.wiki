@@ -29,7 +29,7 @@
 
 [Official Instruction Here](https://docs.mongodb.com/v3.4/tutorial/install-mongodb-on-ubuntu/#install-mongodb-community-edition)
 
-Mongo on WSL
+## Mongo on WSL
 
 After installing Mongo on WSL, the following commands should be ran:
 
